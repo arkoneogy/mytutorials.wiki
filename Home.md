@@ -138,4 +138,4 @@ Step 3: Configure Git to sync your fork with the original arkoneogy/mytutorials 
 </li>
 </ol>
 
-<p>Now, you can keep your fork synced with the upstream repository with a few Git commands. 
+<p>Now, you can keep your fork synced with the upstream repository with a few Git commands.</p>
