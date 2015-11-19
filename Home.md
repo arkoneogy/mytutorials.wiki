@@ -75,8 +75,8 @@ Step 1: Set Up Git</h4>
 <p>Press <strong>Enter</strong>. Your local clone will be created.</p>
 
 <pre class="command-line">
-<span class="command">git clone https://github.com/<em>YOUR-USERNAME</em>/Spoon-Knife</span>
-<span class="output"><span># </span>Cloning into `Spoon-Knife`...</span>
+<span class="command">git clone https://github.com/<em>YOUR-USERNAME</em>/mytutorials</span>
+<span class="output"><span># </span>Cloning into `mytutorials`...</span>
 <span class="output"><span># </span>remote: Counting objects: 10, done.</span>
 <span class="output"><span># </span>remote: Compressing objects: 100% (8/8), done.</span>
 <span class="output"><span># </span>remove: Total 10 (delta 1), reused 10 (delta 1)</span>
@@ -139,4 +139,3 @@ Step 3: Configure Git to sync your fork with the original arkoneogy/mytutorials 
 </ol>
 
 <p>Now, you can keep your fork synced with the upstream repository with a few Git commands. 
-
