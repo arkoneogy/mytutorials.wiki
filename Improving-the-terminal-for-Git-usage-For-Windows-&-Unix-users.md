@@ -19,7 +19,7 @@ Making Git configurations
 
 Run the following Git configuration commands. The first one will need to be modified if you are using a text editor other than Sublime, or if Sublime is installed in another location for you. See this page for the correct command for a couple of other popular text editors. For any other editor, you'll need to enter the command you use to launch that editor from Git Bash.
 
-For Windows:
+For Windows Or Unix Instructions given
 If you use [Sublime](http://www.sublimetext.com/2), you can do this by adding the following line to your .bash_profile:
 ```
 alias subl="C:/Program\ Files/Sublime\ Text\ 2/sublime_text.exe"
